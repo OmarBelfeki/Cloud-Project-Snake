@@ -1,0 +1,27 @@
+<!-- static/index.html -->
+<!doctype html>
+<html lang="eng">
+<head>
+    <meta charset="utf-8" />
+    <title>Multiplayer Snake</title>
+    <style>
+        body { font-family: Arial, sans-serif; display:flex; gap:20px; padding:20px }
+        canvas { background:#f0f0f0; image-rendering: pixelated }
+        #ui { width:300px }
+        #players { font-size:14px }
+    </style>
+</head>
+<body>
+<canvas id="game" width="800" height="600"></canvas>
+<div id="ui">
+    <h3>Multiplayer Snake</h3>
+    <div>
+        <label>Player ID: <input id="playerId"/></label>
+        <button id="joinBtn">Join</button>
+    </div>
+    <div id="players"></div>
+    <p>Use arrow keys or WASD to move.</p>
+</div>
+<script src="/static/game.js"></script>
+</body>
+</html>
